@@ -1,1 +1,3 @@
 brag-output*/
+infra/.env
+infra/backups/
