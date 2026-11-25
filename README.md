@@ -22,6 +22,8 @@
 >
 > **Sprints Schedule:** 3 Sprints Total
 >
+> **Prototype (UI/UX):** [Figma](https://www.figma.com/design/OVhudUsWjreD7WMn2q9PNZ/INDICE-AKAER?node-id=3012-4&t=ZBjJKgAoQMOoGRl1-1)
+>
 > **Documentation Directory:** [Link](./documentation/)
 >
 > **Project Video:** [YouTube](https://link-do-seu-video.com) <!-- TODO: substituir pela URL real -->
