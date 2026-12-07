@@ -18,15 +18,13 @@
 
 </div>
 
-> **Project Status:** Sprint 3 in Progress
+> **Project Status:** Completed
 >
 > **Sprints Schedule:** 3 Sprints Total
 >
 > **Prototype (UI/UX):** [Figma](https://www.figma.com/design/OVhudUsWjreD7WMn2q9PNZ/INDICE-AKAER?node-id=3012-4&t=ZBjJKgAoQMOoGRl1-1)
 >
 > **Documentation Directory:** [Link](./documentation/)
->
-> **Project Video:** [YouTube](https://link-do-seu-video.com) <!-- TODO: substituir pela URL real -->
 
 ---
 
@@ -44,7 +42,7 @@ The core challenge consists of optimizing the reading, cross-referencing, and in
 
 ## Proposed Solution
 
-To eliminate manual bottlenecks and mitigate compliance risks, our team is developing **Índice**, an intelligent document orchestration and analysis platform. The solution addresses the challenge through three foundational pillars:
+To eliminate manual bottlenecks and mitigate compliance risks, our team developed **Índice**, an intelligent document orchestration and analysis platform. The solution addresses the challenge through three foundational pillars:
 
 * **Centralized Ingestion & Pipeline Processing:** Standardizes file intake, parsing unstructured data and structuring core technical metadata automatically into hybrid database storage (PostgreSQL and MongoDB).
 * **AI-Assisted Knowledge Discovery:** Uses contextual AI models to automatically classify incoming files, cross-reference technical standards across domains, generate multi-document executive summaries, and surface relevant excerpts via semantic and multi-parameter search.
@@ -99,8 +97,6 @@ To eliminate manual bottlenecks and mitigate compliance risks, our team is devel
 | **Sprint 1** | 07/09 - 27/09 | [Sprint 1 Documentation](./documentation/process/sprints/sprint-1/README.md) | [YouTube](https://youtu.be/aVUMzzObDG0) |
 | **Sprint 2** | 05/10 - 25/10 | [Sprint 2 Documentation](./documentation/process/sprints/sprint-2/README.md) | [YouTube](https://youtu.be/cttGirOm9I8) |
 | **Sprint 3** | 02/11 - 22/11 | [Sprint 3 Documentation](./documentation/process/sprints/sprint-3/README.md) | [YouTube](https://youtu.be/lT6RLD1LdT4) |
-
-<!-- TODO: trocar "Em breve" por [YouTube](URL) conforme os vídeos forem publicados -->
 
 ---
 
